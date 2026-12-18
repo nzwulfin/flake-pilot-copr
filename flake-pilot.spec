@@ -1,5 +1,5 @@
 Name:           flake-pilot
-Version:        3.2.30
+Version:        3.2.31
 Release:        %autorelease
 Summary:        Launcher for execution of applications inside containers and VMs
 
